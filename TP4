@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Grid Boxes</title>
+    <link rel="stylesheet" href="structure.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="box box1">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8SMBwfOzTYKjUwzzojR4fY_sYz-NSHx9PYw&s" width="200" height="auto">
+        <h2>Titre 1</h2>
+        <p>DOMAINE DES ARTS</p>
+        <button>Voir plus</button>
+    </div>
+
+    <div class="box box2">
+        <img src="https://modo3.com/thumbs/fit630x300/95770/1666859864/%D9%85%D9%88%D8%B6%D9%88%D8%B9_%D8%AA%D8%B9%D8%A8%D9%8A%D8%B1_%D8%B9%D9%86_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9_%D9%88%D8%A3%D9%87%D9%85%D9%8A%D8%AA%D9%87%D8%A7.jpg"width="200" height="auto">
+        <h2>Titre 2</h2>
+        <p>DOMAINE DE SPORT</p>
+        <button>Voir plus</button>
+    </div>
+
+    <div class="box box3">
+        <img src="https://modo3.com/thumbs/fit630x300/130803/1634796813/%D9%85%D9%82%D8%A7%D9%84_%D8%B9%D9%86_%D9%85%D8%A7%D8%AF%D8%A9_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA.jpg"width="200" height="auto">
+        <h2>Titre 3</h2>
+        <p>DOMAINE DE MATHEMATIQUE</p>
+        <button>Voir plus</button>
+    </div>
+
+    <div class="box box4">
+        <img src="https://edtecharabia.com/wp-content/uploads/2022/05/%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9.jpeg"width="200" height="auto">
+        <h2>Titre 4</h2>
+        <p>DOMAINE DE TECHNOLOGIQUE</p>
+        <button>Voir plus</button>
+    </div>
+
+</div>
+
+</body>
+</html>
+
+
+
+
+
+.box image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+.box {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0,3s ease; 
+}
+.box:hover{
+    transform: scale(1.05);
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:20px;
+}
+.box1 {
+    grid-column: 2/4;
+    grid-row: 1/2;
+}
+
+.box {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    
+}
+.box3 {
+    grid-column: 2/3;
+    grid-row: 2/3;
+    
+}
+
